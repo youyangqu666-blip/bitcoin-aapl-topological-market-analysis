@@ -24,7 +24,7 @@ The study explores whether topological signals can identify market instability a
 
 Comparison of normalized BTC and AAPL returns after preprocessing and standardization.
 
-![Scaled Returns](images/scaled_returns.png)
+![Scaled Returns](scaled_returns.png)
 
 ---
 
@@ -32,7 +32,7 @@ Comparison of normalized BTC and AAPL returns after preprocessing and standardiz
 
 Persistence diagram generated from the 4D delay embedding space using Vietorisâ€“Rips complexes.
 
-![Persistence Diagram](images/persistence_diagram.png)
+![Persistence Diagram](persistence_diagram.png)
 
 ---
 
@@ -40,7 +40,7 @@ Persistence diagram generated from the 4D delay embedding space using Vietorisâ€
 
 Evolution of the H1 persistence norm over time. Peaks above the statistical threshold may indicate periods of elevated market instability and structural complexity.
 
-![L1 Norm](images/l1_norm.png)
+![L1 Norm](l1_norm.png)
 
 ---
 
@@ -48,7 +48,7 @@ Evolution of the H1 persistence norm over time. Peaks above the statistical thre
 
 Comparison between topological complexity signals and traditional GARCH(1,1) conditional volatility modelling.
 
-![TDA vs GARCH](images/tda_vs_garch.png)
+![TDA vs GARCH](tda_vs_garch.png)
 
 ---
 
